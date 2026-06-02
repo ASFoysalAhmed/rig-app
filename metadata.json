@@ -1,0 +1,6 @@
+{
+  "name": "Workshop Manager",
+  "description": "Android app for managing job cards, customers, vehicles and prints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
